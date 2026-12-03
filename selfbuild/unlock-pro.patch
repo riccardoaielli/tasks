@@ -1,0 +1,11 @@
+diff --git a/kmp/src/commonMain/kotlin/org/tasks/billing/DebugPro.kt b/kmp/src/commonMain/kotlin/org/tasks/billing/DebugPro.kt
+index 6a4b5f7f77..72d516ce94 100644
+--- a/kmp/src/commonMain/kotlin/org/tasks/billing/DebugPro.kt
++++ b/kmp/src/commonMain/kotlin/org/tasks/billing/DebugPro.kt
+@@ -9,5 +9,5 @@ val TasksPreferences.debugProFlow: Flow<Boolean>
+     get() = if (TasksBuildConfig.DEBUG) {
+         flow(TasksPreferences.debugPro, false)
+     } else {
+-        flowOf(false)
++        flowOf(true) // selfbuild: sblocca le funzioni Pro (sync CalDAV) nelle build locali
+     }
