@@ -33,7 +33,7 @@ Altre opzioni:
 | `selfbuild/update.sh 15.15.0-beta01` | un tag specifico (anche beta) |
 | `selfbuild/update.sh --main` | ultimo codice di sviluppo (meno stabile) |
 | `selfbuild/update.sh --no-push` | non aggiorna il fork su GitHub |
-| `selfbuild/build.sh --install` | ricompila la versione attuale senza aggiornare |
+| `selfbuild/update.sh --force` | ricompila e reinstalla anche se già aggiornato |
 
 Le nuove release sono elencate su <https://github.com/tasks/tasks/releases>.
 I dati dell'app restano in `~/Library/Application Support/Tasks.org` e sono
